@@ -1,0 +1,8 @@
+# Work log
+
+Two lines a day are enough (README §11.2): hours, progress and blockers. Log **data-entry
+minutes** separately, because they are the H3 measurement (`docs/hypotheses.md` §3).
+
+| Date | Dev hours | Data-entry min | Done | Blockers |
+|---|---|---|---|---|
+| 2026-12-06 | | 0 | Week 0 scaffolding: pyproject (uv), Ruff, pytest, mypy, pre-commit, package layout, architecture tests, ADRs, hypotheses draft | Thresholds in `docs/hypotheses.md` still to be registered |

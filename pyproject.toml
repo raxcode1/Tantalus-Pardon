@@ -1,0 +1,109 @@
+[project]
+name = "tantalus-pardon"
+version = "0.0.1"
+description = "Decision-support prototype: optimized, explainable grocery shopping plans under guideline-based nutritional constraints."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit>=1.40",
+    "pulp[highs,cbc]>=4.0",   # PuLP 4 no longer bundles CBC; extras install both solvers (ADR 003)
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "sqlmodel>=0.0.22",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "pyyaml>=6.0",
+    "plotly>=5.24",
+    "rapidfuzz>=3.10",
+    "httpx>=0.27",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "hypothesis>=6.115",
+    "ruff>=0.8",
+    "mypy>=1.13",
+    "pandas-stubs>=2.2",
+    "types-pyyaml>=6.0",
+    "pre-commit>=4.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tantalus"]
+
+# ---------------------------------------------------------------- ruff (§12.2)
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "I",        # isort
+    "B",        # bugbear
+    "UP",       # pyupgrade
+    "SIM",      # simplify
+    "NPY",      # numpy-specific rules (incl. legacy global RNG, §12.2)
+    "PD",       # pandas-vet
+    "RUF",      # ruff-specific
+    "PT",       # pytest style
+    "DTZ",      # timezone-aware datetimes (§12.2)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["DTZ"]
+
+# ---------------------------------------------------------------- pytest (§12.3)
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+xfail_strict = true
+
+[tool.coverage.run]
+source = ["tantalus"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+# ---------------------------------------------------------------- mypy (§12.2)
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "src"
+packages = ["tantalus"]
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+check_untyped_defs = true
+
+# Strict typing on the functional core (§6, §12.2).
+[[tool.mypy.overrides]]
+module = [
+    "tantalus.estimate.*",
+    "tantalus.optimize.*",
+    "tantalus.simulate.*",
+    "tantalus.analytics.*",
+]
+# Equivalent of --strict (which mypy does not accept per module).
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+disallow_untyped_calls = true
+disallow_untyped_decorators = true
+disallow_any_generics = true
+disallow_subclassing_any = true
+warn_return_any = true
+no_implicit_reexport = true
+strict_equality = true
+extra_checks = true
