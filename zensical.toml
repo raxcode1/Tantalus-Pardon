@@ -16,6 +16,7 @@ nav = [
   { "Getting started" = [
     "getting-started/installation.md",
     "getting-started/first-run.md",
+    "getting-started/other-devices.md",
   ] },
   { "User guide" = [
     "user-guide/index.md",
@@ -45,6 +46,7 @@ nav = [
       "decisions/005-functional-core.md",
       "decisions/006-integer-minor-units.md",
       "decisions/007-docs-site.md",
+      "decisions/008-remote-access-tailscale.md",
     ] },
   ] },
 ]

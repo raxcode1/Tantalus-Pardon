@@ -26,6 +26,7 @@ plan looks the way it does and how reliable it is.
 | Feature | What it does for you | Status |
 |---|---|---|
 | Installation and app shell | Install and open the app | :material-check: Available |
+| [Phone and other devices](getting-started/other-devices.md) | Open the app from any of your devices, privately, through Tailscale | :material-check: Available |
 | [Recording prices](user-guide/recording-prices.md) | Keep your receipts in a CSV file that the importer will read | :material-check: Available (CSV format and template) |
 | [Stores and products](user-guide/stores-and-products.md) | Register stores, map store labels to products | Planned, Week 1 |
 | [Price import](user-guide/recording-prices.md#importing-into-the-app) | Import CSV files with a report of every rejected row | Planned, Week 1 |
@@ -39,6 +40,7 @@ plan looks the way it does and how reliable it is.
 
 - **New here?** Read [Installation](getting-started/installation.md), then
   [First run](getting-started/first-run.md).
+- **On your phone?** See [Use it from your phone and other devices](getting-started/other-devices.md).
 - **Want to help the experiment?** Start [recording prices](user-guide/recording-prices.md)
   today. Real receipts are the most valuable input.
 - **Developer?** See [Contributing](development/contributing.md) and the full design

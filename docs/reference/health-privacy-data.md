@@ -28,7 +28,9 @@ Consult a qualified health professional for personal dietary decisions.
 
 - All personal data (receipts, household composition, store locations) stays in a local file
   on your computer.
-- There is no telemetry and no third-party analytics.
+- There is no telemetry and no third-party analytics. Streamlit's usage statistics are switched off.
+- The app listens only on your own computer. Your other devices reach it privately through
+  Tailscale ([guide](../getting-started/other-devices.md)), and the data never leaves your computer.
 - Only store locations are stored. Your own position is never tracked.
 - Any public demo uses only fictional data and store names ("Store A").
 

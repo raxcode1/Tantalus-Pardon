@@ -12,6 +12,17 @@ Created by copying `.env.example` (see [Installation](../getting-started/install
 !!! note
     The app starts reading these settings when the data features arrive in Week 1.
 
+## App server settings (`.streamlit/config.toml`)
+
+| Setting | Value | Why |
+|---|---|---|
+| `server.address` | `localhost` | The app is reachable only from this computer. Other devices go through Tailscale ([guide](../getting-started/other-devices.md)) |
+| `server.port` | `8501` | The port that `tailscale serve --bg 8501` shares |
+| `browser.gatherUsageStats` | `false` | No telemetry |
+
+!!! warning
+    Don't change `server.address` to `0.0.0.0`: that would expose the app to everyone on the same network. A test fails if the privacy settings are changed.
+
 ## Dietary guidelines (`config/guidelines.yaml`)
 
 !!! note "Planned, Week 2"

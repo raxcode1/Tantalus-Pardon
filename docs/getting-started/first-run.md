@@ -11,6 +11,11 @@ uv run streamlit run src/tantalus/app/streamlit_app.py
 Your browser opens at <http://localhost:8501>. If it doesn't, open that address yourself.
 To stop the app, press ++ctrl+c++ in the terminal.
 
+On Windows you can instead double-click `scripts/start-app.cmd` in the project folder.
+
+!!! tip "Using a phone or another device?"
+    See [Use it from your phone and other devices](other-devices.md).
+
 ## What you will see today
 
 The app currently shows the welcome screen and the health disclaimer. Data entry, the

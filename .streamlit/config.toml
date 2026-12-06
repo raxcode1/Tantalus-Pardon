@@ -1,0 +1,13 @@
+# Streamlit settings for Tantalus-Pardon. Read from the folder where `streamlit run` starts.
+# tests/unit/test_streamlit_config.py guards the privacy settings below.
+
+[server]
+# Listen on this computer only. Other devices reach the app through Tailscale Serve,
+# which forwards to localhost (docs: getting-started/other-devices.md, ADR 008).
+# Without this, Streamlit listens on every network the PC is connected to.
+address = "localhost"
+port = 8501
+
+[browser]
+# No telemetry (README §15). Streamlit collects usage statistics unless this is false.
+gatherUsageStats = false
