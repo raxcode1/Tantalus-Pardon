@@ -32,6 +32,9 @@ dev = [
     "types-pyyaml>=6.0",
     "pre-commit>=4.0",
 ]
+docs = [
+    "zensical>=0.1.5",
+]
 
 [build-system]
 requires = ["hatchling>=1.26"]

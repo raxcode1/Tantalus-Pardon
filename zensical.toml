@@ -1,0 +1,115 @@
+# Documentation site — built with Zensical, published to GitHub Pages by
+# .github/workflows/docs.yml. Preview locally:  uv run --group docs zensical serve
+# See docs/decisions/007-docs-site.md for why Zensical.
+
+[project]
+site_name = "Tantalus-Pardon"
+site_description = "Optimized, explainable grocery shopping plans under guideline-based nutritional constraints."
+site_url = "https://raxcode1.github.io/Tantalus-Pardon/"
+repo_url = "https://github.com/raxcode1/Tantalus-Pardon"
+repo_name = "raxcode1/Tantalus-Pardon"
+edit_uri = "edit/master/docs/"
+copyright = "Code licensed under Apache-2.0. Not medical or dietetic advice."
+
+nav = [
+  { "Home" = "index.md" },
+  { "Getting started" = [
+    "getting-started/installation.md",
+    "getting-started/first-run.md",
+  ] },
+  { "User guide" = [
+    "user-guide/index.md",
+    "user-guide/recording-prices.md",
+    "user-guide/stores-and-products.md",
+    "user-guide/shopping-plan.md",
+    "user-guide/uncertainty.md",
+    "user-guide/spending-analytics.md",
+  ] },
+  { "Reference" = [
+    "reference/configuration.md",
+    "reference/health-privacy-data.md",
+  ] },
+  { "Development" = [
+    "development/contributing.md",
+    "development/documentation.md",
+  ] },
+  { "Project records" = [
+    "hypotheses.md",
+    "log.md",
+    { "Decisions (ADRs)" = [
+      "decisions/README.md",
+      "decisions/001-streamlit-ui.md",
+      "decisions/002-sqlite.md",
+      "decisions/003-pulp-highs-cbc.md",
+      "decisions/004-no-scraping.md",
+      "decisions/005-functional-core.md",
+      "decisions/006-integer-minor-units.md",
+      "decisions/007-docs-site.md",
+    ] },
+  ] },
+]
+
+extra_javascript = [
+  "javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
+]
+
+[project.theme]
+language = "en"
+features = [
+  "content.action.edit",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tasklist.custom_checkbox = true
