@@ -38,6 +38,8 @@
 18. [License](#18-license)
 19. [References](#19-references)
 
+*For the story behind the name — the myth of Tantalus and why this project is his "pardon" — see [§1.3](#13-the-name-the-myth-of-tantalus-and-why-pardon).*
+
 **How to read this document.** Sections 1–3 explain *why* the project exists and how success will be judged. Sections 4–7 define *what* will be built. Sections 8–13 explain *how* to build and validate it. Sections 14–15 cover what can go wrong and what must not be done. If you are the developer, read §3 and §11 before writing any code.
 
 ---
@@ -61,9 +63,32 @@ Tantalus-Pardon collects price observations, normalizes them, scores how reliabl
 
 Every recommendation is **explainable**: the system shows which constraints drive the cost, how fresh the underlying prices are, and the range of likely outcomes.
 
-### 1.3 Name
+### 1.3 The name: the myth of Tantalus and why "Pardon"
 
-In Greek mythology, Tantalus was condemned to stand in water that receded whenever he bent to drink, beneath fruit that pulled away whenever he reached for it. Grocery shopping can feel similar: the better deal is always at another store, expired last week, or hidden in another package size. *Tantalus-Pardon* is meant to end that sentence by putting the fruit back within reach.
+#### The myth
+
+Tantalus was a wealthy king of Mount Sipylus and a son of Zeus. He was so favoured that the gods invited him to dine with them on Mount Olympus. He abused that trust. He stole the gods' food and drink (ambrosia and nectar), revealed their secrets to mortals and, in the best-known version of the myth, killed his own son Pelops and served him at a feast to test whether the gods were truly all-knowing.
+
+The gods saw through the horror. They brought Pelops back to life and gave him an ivory shoulder to replace the piece that Demeter, distracted by grief for her daughter Persephone, had eaten. Tantalus was cast into the underworld (Tartarus). There he stands forever in a pool of water that drains away whenever he bends to drink, beneath branches heavy with fruit that pull back whenever he reaches for them. Some versions also hang a huge boulder over his head, so he lives in constant dread.
+
+His punishment gave English the word **tantalize**: to show someone something they want while keeping it out of reach.
+
+#### Why the myth fits the problem
+
+| Element of the punishment | Its counterpart in everyday food shopping |
+|---|---|
+| **Fruit that pulls back when he reaches for it** | The better deal is always somewhere else: at another store, ended last week, or hidden in a different package size |
+| **Water that drains away when he tries to drink** | The food budget runs out before the month does |
+| **The boulder hanging overhead** | The constant low-level worry about rising prices and whether the money will last |
+| **Too much to grasp** | Hundreds of stores and thousands of prices. The human mind can't do all the calculations needed to spend less and still eat well |
+
+#### Why "Pardon"
+
+Tantalus was never pardoned. His sentence was eternal. The everyday shopper, though, has committed no crime, yet lives under a version of the same sentence: value that is visible but always just out of reach.
+
+**Tantalus-Pardon** is the pardon the myth never granted. Instead of leaving people to chase receding prices by intuition, the system does the calculations people can't do in their heads: it compares, optimizes and simulates. The goal is to bring the fruit back within reach, stop the water from draining away and make the boulder's weight measurable, and so manageable.
+
+The name is also a reminder of the project's ethics. Tantalus's crime was **abusing trust**. Tantalus-Pardon must earn trust instead of exploiting it: transparent calculations, honest uncertainty, no hidden agenda, and a clear boundary that it is never a substitute for medical advice.
 
 ---
 
